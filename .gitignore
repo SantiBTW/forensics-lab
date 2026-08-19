@@ -1,0 +1,7 @@
+evidencia/
+*.pcap
+*.dd
+*.E01
+*.raw
+*.vmdk
+__pycache__/
